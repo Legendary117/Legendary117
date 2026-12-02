@@ -4,6 +4,7 @@
 ## ⭐ Recently Starred
 
 <!-- RECENT_STARS:START -->
+- [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
 - [ytDownloader](https://github.com/aandrew-me/ytDownloader) — Desktop app to download audio/video from hundreds of sites
 - [Ventoy](https://github.com/ventoy/Ventoy) — A new bootable USB solution.
 - [reVCDOS](https://github.com/Lolendor/reVCDOS) — Web-based port of GTA: Vice City running in browser via WebAssembly.
@@ -13,5 +14,4 @@
 - [redlib](https://github.com/redlib-org/redlib) —  Private front-end for Reddit 
 - [openwrt](https://github.com/openwrt/openwrt) — This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.
 - [anonaddy](https://github.com/anonaddy/anonaddy) — Anonymous email forwarding
-- [flock-back](https://github.com/NSM-Barii/flock-back) — Wardriving tool for finding Flock Cameras.
 <!-- RECENT_STARS:END -->
