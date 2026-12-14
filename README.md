@@ -6,7 +6,7 @@
 <!-- RECENT_STARS:START -->
 - [apprise](https://github.com/caronc/apprise) — Apprise - Push Notifications that work with just about every platform!
 - [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
-- [ytDownloader](https://github.com/aandrew-me/ytDownloader) — Desktop app to download audio/video from hundreds of sites
+- [ytDownloader](https://github.com/aandrew-me/ytDownloader) — A modern, cross-platform video and audio downloader for YouTube and hundreds of other sites.
 - [Ventoy](https://github.com/ventoy/Ventoy) — A new bootable USB solution.
 - [reVCDOS](https://github.com/Lolendor/reVCDOS) — Web-based port of GTA: Vice City running in browser via WebAssembly.
 - [fluxer](https://github.com/fluxerapp/fluxer) — A free and open source instant messaging and VoIP chat app built for friends, groups, and communities.
